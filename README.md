@@ -17,8 +17,5 @@ Author: BionicCode
 <br>
 <!-- doc-metadata-presentation:end -->
 
-# template-visual-studio-repository
+# Bionic Calculators
 
-This template distributes portable engineering instructions for repository agents.
-Read the [agent instruction architecture](docs/agent-instruction-architecture.md)
-for the canonical files, routing rules, ownership boundaries, and rollout contract.
